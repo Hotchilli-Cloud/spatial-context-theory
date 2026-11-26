@@ -2,7 +2,7 @@
 
 **Tony Turner**
 SpatialThinking.ai
-January 2025
+January 2025 (v1.3, revised November 2026: section 6.3 names the Human and AI Collaboration Layer)
 
 ---
 
@@ -154,11 +154,23 @@ Current AI systems are limited by context window size. Spatial views provide nat
 
 Multi-agent systems require shared understanding. Visual views provide a common reference that all agents can read and reason about.
 
-### 6.3 Human-AI Collaboration
+### 6.3 The Human and AI Collaboration Layer
 
-The view becomes the collaboration surface. Humans express intent visually. AI executes against that intent. Both observe the same structure.
+Spatial views are more than documentation. They are the layer where humans and AI work together: the Human and AI Collaboration Layer.
+
+A human draws or amends a View to express intent. AI reads the same View, does the work against it, and writes its changes back into the View. Neither side works from a private model of the system.
 
 Humans reason over the View: boxes, lines and names they can see. AI reasons over the same View as a graph: modules are nodes, connections are edges, and names and file pointers are properties. Most diagrams are already stored as structured data behind the picture, so nothing has to be translated. The picture and the graph are one thing, read two ways.
+
+The layer has three properties:
+
+- **No hidden state.** Both sides see the same structure.
+- **Visible change.** Every change is a change to the View, so a human can approve, reject or roll back AI work without reading code.
+- **Intent stays with the human.** AI proposes changes to the layer; humans decide what stands.
+
+This is also why the documentation problem matters more now, not less. When AI writes much of the code, documentation that drifts misleads people and AI agents at the same time, and errors compound. A shared layer that both sides read and change keeps the documentation tied to the system as AI works on it.
+
+As teams add more agents, this layer becomes the one place where many people and many agents share the same picture of the system.
 
 ---
 
