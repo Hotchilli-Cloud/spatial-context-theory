@@ -204,7 +204,7 @@ Tony Turner is the founder of Spatial Thinking, a research practice exploring ho
 
 ## Citation
 
-Turner, T. (2025). Spatial Context: Why Visual Views Solve the Documentation Problem in AI Systems. SpatialThinking.ai.
+Turner, T. (2025). Spatial Context: Why Visual Views Solve the Documentation Problem in AI Systems. SpatialThinking.ai. https://doi.org/10.5281/zenodo.24613899
 
 ---
 

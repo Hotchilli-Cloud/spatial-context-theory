@@ -1,5 +1,7 @@
 # Spatial Context Theory
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24613899.svg)](https://doi.org/10.5281/zenodo.24613899)
+
 **Why Visual Views Solve the Documentation Problem in AI Systems**
 
 By Tony Turner | [SpatialThinking.ai](https://spatialthinking.ai) | January 2025
@@ -95,3 +97,10 @@ This work is licensed under the [MIT License](LICENSE).
 ---
 
 **Spatial Context Theory - is all you need.**
+
+
+## Cite
+
+Turner, T. (2025). *Spatial Context: Why Visual Views Solve the Documentation Problem in AI Systems* (v1.3). SpatialThinking.ai. https://doi.org/10.5281/zenodo.24613899
+
+The DOI above always points to the latest version; each release has its own version DOI on Zenodo.

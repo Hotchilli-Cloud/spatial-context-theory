@@ -7,6 +7,7 @@ authors:
     given-names: Tony
     affiliation: "Spatial Thinking (NodeMax Limited)"
 version: "1.3"
+doi: 10.5281/zenodo.24613899
 date-released: 2026-11-28
 license: MIT
 url: "https://spatialthinking.ai"
