@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Spatial Context: Why Visual Views Solve the Documentation Problem in AI Systems"
+type: article
+authors:
+  - family-names: Turner
+    given-names: Tony
+    affiliation: "Spatial Thinking (NodeMax Limited)"
+version: "1.3"
+date-released: 2026-11-28
+license: MIT
+url: "https://spatialthinking.ai"
+repository-code: "https://github.com/Hotchilli-Cloud/spatial-context-theory"
+keywords:
+  - Spatial Context Theory
+  - documentation
+  - AI-assisted development
+  - Human and AI Collaboration Layer
+abstract: >-
+  Hierarchical visual views, properly structured, make documentation a generated
+  output rather than a maintained input, and act as the Human and AI Collaboration
+  Layer where people and AI work from the same structure. First published January
+  2025; v1.3 revised November 2026.

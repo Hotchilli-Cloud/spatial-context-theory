@@ -1,0 +1,22 @@
+{
+  "title": "Spatial Context: Why Visual Views Solve the Documentation Problem in AI Systems",
+  "upload_type": "publication",
+  "publication_type": "workingpaper",
+  "description": "As AI-assisted development scales, error rates rise with application complexity. This paper argues the root cause is context architecture, not AI capability. It proposes Spatial Context Theory: hierarchical visual views, properly structured, make documentation a generated output rather than a maintained input, and act as the Human and AI Collaboration Layer where people and AI work from the same structure. First published January 2025; v1.3 revised November 2026.",
+  "creators": [
+    { "name": "Turner, Tony", "affiliation": "Spatial Thinking (NodeMax Limited)" }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "Spatial Context Theory",
+    "documentation",
+    "AI-assisted development",
+    "Human and AI Collaboration Layer",
+    "visual architecture",
+    "AI agents"
+  ],
+  "language": "eng",
+  "related_identifiers": [
+    { "identifier": "https://spatialthinking.ai", "relation": "isDocumentedBy", "resource_type": "other" }
+  ]
+}
